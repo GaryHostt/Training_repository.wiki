@@ -1,7 +1,5 @@
 Welcome to the Training_repository wiki!
 
-Welcome to the Training Database wiki!
-
 
 Features added to MS Access database
 1.	Auto backup of database
