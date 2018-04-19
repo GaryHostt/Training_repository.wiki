@@ -40,3 +40,5 @@ How to edit/add trainers/auditors and employee activity status:
 Note: only available to level 4 and 5 users
 Click the main menu button on the left and then click the update trainers, auditors, and activity button
 Change the textboxes for employees as necessary, you can sort with the small arrows facing downwards next to the column headings
+
+[How this database was uploaded to GitHub](https://github.com/timabell/msaccess-vcs-integration)
