@@ -434,5 +434,9 @@ Select Case Qualification
     Case Else
         ColumnName2 = "Area:Qualfication"
    
-End Select
-End Function
+    End Select
+    End Function
+
+Notes:
+
+Look up tables are used to manage the many to many relationships because it's easier to integrate mass training entry and they're still easily query-able. 
